@@ -408,8 +408,8 @@ This is a live doc that captures the status of all the APIs which have been form
       </td>
       <td><ul><li>TSC Approved (2024/05/02) & Onboarded (2025/03/07) </li></ul></td>
       <td>
-        <a href="https://github.com/camaraproject/DeviceVisitLocation">DeviceVisitedLocations</a><br>
-        <a href="https://github.com/camaraproject/DeviceVisitLocation/blob/main/MAINTAINERS.MD">Maintainers</a>
+        <a href="https://github.com/camaraproject/DeviceVisitedLocations">DeviceVisitedLocations</a><br>
+        <a href="https://github.com/camaraproject/DeviceVisitedLocations/blob/main/MAINTAINERS.MD">Maintainers</a>
       </td>
       <td>No release</td>
     </tr>

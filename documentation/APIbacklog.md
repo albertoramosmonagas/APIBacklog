@@ -401,14 +401,14 @@ This is a live doc that captures the status of all the APIs which have been form
       </td>
     </tr>
     <tr>
-      <th>Device Visit Location</th>
+      <th>Device Visited Locations</th>
       <td>China Unicom*<div>China Unicom, Huawei, GSMA-OGW</div></td>
       <td>
         <a href="https://github.com/camaraproject/APIBacklog/blob/main/documentation/API%20proposals/APIproposal_DeviceVisitLocation_ChinaUnicom.md">Template</a><div>2023/10/25</div>
       </td>
       <td><ul><li>TSC Approved (2024/05/02) & Onboarded (2025/03/07) </li></ul></td>
       <td>
-        <a href="https://github.com/camaraproject/DeviceVisitLocation">DeviceVisitLocation</a><br>
+        <a href="https://github.com/camaraproject/DeviceVisitLocation">DeviceVisitedLocations</a><br>
         <a href="https://github.com/camaraproject/DeviceVisitLocation/blob/main/MAINTAINERS.MD">Maintainers</a>
       </td>
       <td>No release</td>
